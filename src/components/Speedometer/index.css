@@ -1,0 +1,44 @@
+.bg-container {
+  background-color: #07080c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  text-align: center;
+}
+.image {
+  width: 80%;
+  max-width: 800px;
+}
+.heading {
+  font-family: 'Roboto';
+  font-style: italic;
+  color: #ffffff;
+  font-size: 48px;
+}
+.speed {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 36px;
+}
+.description {
+  font-family: 'Roboto';
+  color: #cbd5e1;
+  font-size: 20px;
+}
+.button {
+  padding: 10px;
+  font-size: 16px;
+  color: #ffffff;
+  background-color: #0b69ff;
+  border: none;
+  border-radius: 10px;
+  margin-right: 20px;
+  width: 120px;
+}
+.apply-brake-btn {
+  background-color: transparent;
+  border: 2px solid #94a3b8;
+  color: #cbd5e1;
+}
